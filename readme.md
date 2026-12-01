@@ -1,4 +1,4 @@
-# My Music – Ứng dụng nghe nhạc cá nhân (giao diện "Studio")
+# My Music – Ứng dụng nghe nhạc cá nhân (giao diện "Studio" hiện đại)
 
 Web app nghe nhạc cá nhân: tải nhạc từ YouTube (hoặc upload file), lưu trên cloud miễn phí, nghe với giao diện "Studio" lấy bài đang nghe làm trung tâm: Dock nổi, Stage, Command bar, màu đổi theo ảnh bìa. Cài được như app (PWA), nghe offline.
 
